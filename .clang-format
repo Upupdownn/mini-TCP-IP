@@ -1,0 +1,28 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: Auto
+
+# === 与 .editorconfig 严格对齐的核心规则 ===
+UseTab: Never              # 对应 indent_style = space
+IndentWidth: 4            # 对应 indent_size = 4
+TabWidth: 4
+LineEnding: LF            # 对应 end_of_line = lf (需 clang-format 16+)
+
+# === 现代 C/C++ 工程排版规则 ===
+ColumnLimit: 100          # 单行最大字符数（0 表示不自动折行）
+BreakBeforeBraces: Attach # 左大括号紧跟函数/控制语句同行（如需换行改为 Allman）
+PointerAlignment: Right   # 指针/引用符号靠右（int *p，偏 C 风格；靠左改为 Left）
+IndentCaseLabels: false   # switch 中的 case 与 switch 对齐，减少一层多余缩进
+AccessModifierOffset: -4  # public/private 相对 class 缩进退格 4 格
+NamespaceIndentation: None
+
+# 控制流与短语句规范，避免单行紧凑写法影响调试断点
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# 头文件排序（保留空行分组，避免打乱系统头文件与本地头文件的依赖顺序）
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
+---

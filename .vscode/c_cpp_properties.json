@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "name": "MSYS2-UCRT64",
+      "compilerPath": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cStandard": "gnu17",
+      "cppStandard": "gnu++20",
+      "includePath": ["${workspaceFolder}/**"],
+      "defines": ["_DEBUG", "UNICODE", "_UNICODE"]
+      // 若项目使用 CMake 构建，取消下行注释可让 CMake 自动接管头文件路径与宏定义
+      // "configurationProvider": "ms-vscode.cmake-tools"
+    },
+    {
+      "name": "Linux",
+      "compilerPath": "/usr/bin/gcc",
+      "intelliSenseMode": "linux-gcc-x64",
+      "cStandard": "gnu17",
+      "cppStandard": "gnu++20",
+      "includePath": ["${workspaceFolder}/**"],
+      "defines": ["_DEBUG"]
+    }
+  ],
+  "version": 4
+}

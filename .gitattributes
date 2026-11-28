@@ -1,0 +1,19 @@
+# 默认所有文本文件自动识别并使用 LF（Linux/macOS 标准）
+* text=auto eol=lf
+
+# C / C++ 源码与头文件
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+
+# 构建系统与脚本
+CMakeLists.txt text eol=lf
+*.cmake text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+
+# Windows 原生脚本（强制 CRLF）
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

@@ -1,0 +1,112 @@
+# ==========================================
+# CMake & 构建目录
+# ==========================================
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# ==========================================
+# C / C++ 编译与链接产物
+# ==========================================
+# 目标文件与依赖文件
+*.o
+*.obj
+*.ko
+*.d
+*.gch
+*.pch
+
+# 静态库与动态库
+*.a
+*.la
+*.lo
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# 可执行文件与调试符号
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.dSYM/
+
+# ==========================================
+# Python 运行缓存、虚拟环境与测试产物
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.egg
+*.egg-info/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# 虚拟环境与环境变量
+.venv/
+venv/
+ENV/
+env/
+.env
+.python-version
+
+# 测试、覆盖率与静态检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# ==========================================
+# IDE、索引缓存与编辑器配置
+# ==========================================
+.cache/
+*.swp
+*.swo
+*~
+
+# VS Code：忽略本地临时索引和个人配置，保留团队共享的调试与构建配置
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+!.vscode/extensions.json
+.vscode/ipch/
+
+# ==========================================
+# 操作系统临时文件
+# ==========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux & macOS
+.directory
+.Trash-*
+.DS_Store

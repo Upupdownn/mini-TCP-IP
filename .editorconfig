@@ -1,0 +1,21 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Windows 脚本保留 CRLF 避免执行报错
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+
+# Makefile 语法强制要求真实 Tab 缩进
+[Makefile]
+indent_style = tab
+
+# 前端按惯例使用 2 空格缩进
+[*.{yml,yaml,json}]
+indent_size = 2

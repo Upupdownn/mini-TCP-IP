@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CMake GDB Debug",
+      "type": "cppdbg",
+      "request": "launch",
+      // 动态获取 CMake Tools 当前构建出的可执行文件路径
+      "program": "${command:cmake.launchTargetPath}",
+      "args": [],
+      "stopAtEntry": false,
+      // 将工作目录设为可执行文件所在目录，方便读取相对路径配置文件
+      "cwd": "${command:cmake.getLaunchTargetDirectory}",
+      "externalConsole": false,
+      "MIMode": "gdb",
+      // Windows 平台配置
+      "windows": {
+        "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+        "environment": [
+          {
+            "name": "PATH",
+            "value": "C:\\msys64\\ucrt64\\bin;${env:PATH}"
+          }
+        ]
+      },
+      // Linux 平台配置
+      "linux": {
+        "miDebuggerPath": "/usr/bin/gdb",
+        "environment": []
+      },
+      "setupCommands": [
+        {
+          "description": "启用 GDB 格式化输出",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "使用 Intel 风格反汇编语法",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

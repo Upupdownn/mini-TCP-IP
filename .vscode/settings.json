@@ -1,0 +1,48 @@
+{
+  // 垂直参考线宽度：必须与当前项目 .clang-format 的 ColumnLimit 一致（一般是 100）
+  "editor.rulers": [100],
+
+  // 开启保存自动格式化
+  "[c]": {
+    "editor.formatOnSave": true
+  },
+  "[cpp]": {
+    "editor.formatOnSave": true
+  },
+
+  // === Python 自动格式化（默认使用 Ruff，如用 Black 请对调注释） ===
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    // "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit" // 保存时自动排序并清理未使用的 import
+    }
+  },
+
+  // === 前端与文档自动格式化（依赖 Prettier 插件） ===
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}

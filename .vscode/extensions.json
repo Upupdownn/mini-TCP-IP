@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "ms-vscode.cmake-tools",
+    "ms-python.python",
+    "editorconfig.editorconfig",
+    "charliermarsh.ruff",
+    "esbenp.prettier-vscode",
+    "pkief.material-icon-theme",
+    "yzhang.markdown-all-in-one",
+    "ritwickdey.liveserver"
+  ]
+}
